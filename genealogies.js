@@ -1,7 +1,7 @@
 états = {
 	"🛡️": {affiché: true, sélécteur: "img", display: "inline"},
 	"📆": {affiché: true, sélécteur: "span", display: "inline"},
-	"🌿": {affiché: false, sélécteur: ".éteinte", display: "block"},
+	"🌿": {affiché: false, sélécteur: ".eteinte", display: "block"},
 };
 
 function basculer(clé) {
@@ -35,17 +35,17 @@ ecclesiastiques = {
 
 	"pape": "Pape",
 
-	"archevêque": "Archevêque",
+	"archeveque": "Archevêque",
 
-	"évêque": "Évêque",
+	"eveque": "Évêque",
 
 	"cardinal": "Cardinal",
 
-	"abbé": "Abbé",
+	"abbe": "Abbé",
 
 	"moine": "Moine",
 
-	"prêtre": "Prêtre",
+	"pretre": "Prêtre",
 
 	"chanoine": "Chanoine",
 
@@ -65,11 +65,11 @@ temporels = {
 	"reine": "Reine",
 	"βασιλεων": "Βασιλέων",
 
-	"fürst": "Fürst",
+	"furst": "Fürst",
 
 	"grand-duc": "Grand-Duc",
-	"großherzog": "Großherzog",
-	"großherzogin": "Großherzogin",
+	"grossherzog": "Großherzog",
+	"grossherzogin": "Großherzogin",
 	"великии-князь": "Великий князь",
 	"великая-княжна": "Великая княжна",
 
@@ -88,8 +88,8 @@ temporels = {
 
 	"seigneur": "Seigneur",
 
-	"présomptif": "Héritier présomptif",
-	"mutmaßliche": "Mutmaßliche erbe",
+	"presomptif": "Héritier presomptif",
+	"mutmassliche": "Mutmaßliche erbe",
 	"царевич": "Царевич",
 
 	"chef": "Chef <span>de famille</span>",
@@ -115,7 +115,7 @@ terres = {
 	"bretagne": "<span>de Bretagne</span>",
 	"champagne": "<span>de Champagne</span>",
 	"france": "<span>de France</span>",
-	"jérusalem": "<span>de Jérusalem</span>",
+	"jerusalem": "<span>de Jérusalem</span>",
 	"loutrengen": "<span>vu Loutrengen</span>",
 	"luxembourg": "<span>de Luxembourg</span>",
 	"navarre": "<span>de Navarre</span>",
