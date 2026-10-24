@@ -11,9 +11,9 @@ a {color: #6d6;}
 	margin: 0 6px 0 6px;
 }
 
-body {counter-reset: compte_héritiers;}
+body {counter-reset: compte_heritiers;}
 
-div:not(.dynastie, .couple, .éteinte, .boutons) {
+div:not(.dynastie, .couple, .eteinte, .boutons) {
 	margin: 2px 2px 2px 20px;
 	background-color: rgba(0, 0, 255, 0.02);
 }
@@ -27,11 +27,11 @@ body:not(.navigation) .dynastie:not(.fausse) {border: 1px #99f solid;}
 	display: flex;
 	align-items: flex-end;
 }
-.éteinte {
+.eteinte {
 	border: 1px red dashed;
 	opacity: 0.5;
 }
-div .éteinte {display: none;}
+div .eteinte {display: none;}
 
 h1 {text-align: center;}
 h1:last-of-type {text-align: left;}
