@@ -62,7 +62,11 @@ h3, h3 * {font-family: "deutsche uncialis"; font-weight: normal;}
 
 *[lang="ru"] h1, *[lang="ru"] h1 *,
 *[lang="ru"] h2, *[lang="ru"] h2 *,
-*[lang="ru"] h3, *[lang="ru"] h3 * {font-family: "triod postnaja"; font-weight: normal;}
+*[lang="ru"] h3, *[lang="ru"] h3 * {font-family: "triod postnaja";}
+
+*[lang="el"] h1, *[lang="el"] h1 *,
+*[lang="el"] h2, *[lang="el"] h2 *,
+*[lang="el"] h3, *[lang="el"] h3 * {font-family: "triod postnaja";}
 
 .navigation h3 {margin: 0 3px 10px 3px;}
 
