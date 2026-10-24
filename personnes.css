@@ -1,23 +1,23 @@
 .mort a {color: #77d;}
 .morte a {color: #d7d;}
-.vivant a, .héritier a {color: #99f;}
-.vivante a, .héritière a {color: #f9f;}
-.moine a, .cardinal a, .archevêque a, .abbé a, .chanoine a, .évêque a, .prêtre a, .religieux a, .pape a {color: #ff9;}
+.vivant a, .heritier a {color: #99f;}
+.vivante a, .heritiere a {color: #f9f;}
+.moine a, .cardinal a, .archeveque a, .abbe a, .chanoine a, .eveque a, .pretre a, .religieux a, .pape a {color: #ff9;}
 .saint a, .bienheureux a, .geseenten a {color: #aff;}
 
 .mort {color: #aad;}
 .morte {color: #dad;}
-.vivant, .héritier {color: #ccf;}
-.vivante, .héritière {color: #fcf;}
-.moine, .cardinal, .archevêque, .abbé, .chanoine, .évêque, .prêtre, .religieux, .pape {color: #ffc;}
+.vivant, .heritier {color: #ccf;}
+.vivante, .heritiere {color: #fcf;}
+.moine, .cardinal, .archeveque, .abbe, .chanoine, .eveque, .pretre, .religieux, .pape {color: #ffc;}
 .saint, .bienheureux, .geseenten {color: #cff;}
 
-.héritier {counter-increment: compte_héritiers;}
-.héritier:before {content: "{" counters(compte_héritiers, ".") "} ";}
+.heritier {counter-increment: compte_heritiers;}
+.heritier:before {content: "{" counters(compte_heritiers, ".") "} ";}
 
 .uxoris {border: 1px yellow solid;}
 
-.illégitime {
+.illegitime {
 	border: 1px red solid;
 	opacity: 0.5;
 }
